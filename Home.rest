@@ -62,7 +62,8 @@ AdminLTE Skin
 -------------
 In order to customise the skin, add the key skin with one of the allowed values. skin defaults to "blue".
 
-Available skins: 
+Available skins:
+
 * black 
 * black-light 
 * blue 
@@ -75,6 +76,7 @@ Available skins:
 * red-light 
 * yellow 
 * yellow-light
+
 ::
 
   AdminConfig = {
