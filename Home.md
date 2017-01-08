@@ -1,6 +1,9 @@
 Getting started
+
 0. Prerequisites
+
 This guide is based on **Meteor 1.4**
+
 This package is designed to work with certain types of projects. Your project should be using and have configured
 
 * Iron Router -``` meteor add iron:router```
