@@ -18,7 +18,7 @@ This package is designed to work with certain types of projects. Your project sh
 
 1. Install
 ----------
-Download to your packages directory and run ``meteor add yogiben:admin`` then go to /admin
+Download to your packages directory and run ``meteor add yogiben:admin`` then go to */admin*
 
 2. Config
 ---------
