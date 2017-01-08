@@ -22,23 +22,24 @@ Download to your packages directory and run `meteor add yogiben:admin` then go t
 
 ## 2. Config
 
-The simplest possible config with one, 'Posts', collection.
+The simplest possible config with one, 'Posts', collection. Create a new file as : `Admin_config.js ` and put it into a folder that work both sides ( server and client ) 
 
-### #####Server and Client##### ( usualy /lib/Admin_config.js )
+_( usualy /lib/Admin_config.js )_
 
-AdminConfig = {
-  collections: {
-    Posts: {}
-  }
-};
-This config will make the first user admin.
+`AdminConfig = {`
+  `collections: {`
+    `Posts: {}`
+  `}`
+`};`
+
+**This config will make the first user admin.**
 
 You can also set the adminEmails property which will will override this.
 
-AdminConfig = {
-  name: 'My App',
-  adminEmails: ['ben@code2create.com'],
-  collections: {
-    Posts: {}
-  },
-};
+`AdminConfig = {`
+  `name: 'My App',`
+  `adminEmails: ['ben@code2create.com'],`
+  `collections: {`
+    `Posts: {}`
+  `},`
+`};`
