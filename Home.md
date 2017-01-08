@@ -1,6 +1,6 @@
 Getting started
 
-0. Prerequisites
+## 0. Prerequisites
 
 This guide is based on **Meteor 1.4**
 
@@ -16,6 +16,29 @@ This package is designed to work with certain types of projects. Your project sh
 * Fontawesome - e.g. ```meteor add fortawesome:fontawesome```
 
 
-1. Install
+## 1. Install
 
 Download to your packages directory and run `meteor add yogiben:admin` then go to /admin for the setup wizzard.
+
+## 2. Config
+
+The simplest possible config with one, 'Posts', collection.
+
+### #####Server and Client##### ( usualy /lib/Admin_config.js )
+
+AdminConfig = {
+  collections: {
+    Posts: {}
+  }
+};
+This config will make the first user admin.
+
+You can also set the adminEmails property which will will override this.
+
+AdminConfig = {
+  name: 'My App',
+  adminEmails: ['ben@code2create.com'],
+  collections: {
+    Posts: {}
+  },
+};
