@@ -60,7 +60,7 @@ Check out the documentation.
 
 AdminLTE Skin
 -------------
-In order to customise the skin, add the key skin with one of the allowed values. skin defaults to "blue".
+In order to customise the skin, add the key **skin** with one of the allowed values. skin defaults to "blue".
 
 Available skins:
 
