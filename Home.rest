@@ -2,7 +2,8 @@
 ***
 Getting started
 
-## 0. Prerequisites
+0. Prerequisites
+----------------
 
 This guide is based on **Meteor 1.4**
 
@@ -18,15 +19,15 @@ This package is designed to work with certain types of projects. Your project sh
 * Fontawesome - e.g. ```meteor add fortawesome:fontawesome```
 
 
-## 1. Install
-
+1. Install
+----------
 Download to your packages directory and run `meteor add yogiben:admin` then go to /admin for the setup wizzard.
 
-## 2. Config
-
+2. Config
+---------
 The simplest possible config with one, 'Posts', collection. Create a new file as : `Admin_config.js ` and put it into a folder that work both sides ( server and client ) 
 
-_( usualy /lib/Admin_config.js )_
+*( usualy /lib/Admin_config.js )*
 ::
 
   AdminConfig = {
