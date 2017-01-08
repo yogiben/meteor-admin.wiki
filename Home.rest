@@ -5,13 +5,17 @@ This guide is based on **Meteor 1.4**
 
 This package is designed to work with certain types of projects. Your project should be using and have configured
 
+essential packages for proper working of AdminLTe : 
+
 * Iron Router -  ``$ meteor add iron:router``
 * Collection Helpers - ``$ meteor add dburles:collection-helpers``
-* Collection2 - ``$ meteor add aldeed:collection2``
+* Collection2 - ``$ meteor add aldeed:collection2`` or ``aldeed:collection2-core``
 * An accounts system - e.g. ``$ meteor add accounts-base accounts-password``
 * Roles - ``$ meteor add alanning:roles``
 *       - ``$ meteor npm install --save bcrypt`` ( ? )
 * Less -  ``$ meteor add less@2.7.5`` *(if having issues add=> --allow-incompatible-update)*
+* Account UI - ``$ meteor add accounts-ui``: to get the login button so you can reg as user
+* Tabular - ``$ meteor add aldeed:tabular``: to render the tables of the content
 * Bootstrap 3 - e.g. ``$ meteor add twbs:bootstrap``
 * Fontawesome - e.g. ``$ meteor add fortawesome:fontawesome``
 
