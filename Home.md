@@ -36,10 +36,10 @@ _( usualy /lib/Admin_config.js )_
 
 You can also set the adminEmails property which will will override this.
 
-`AdminConfig = {`
-  `name: 'My App',`
-  `adminEmails: ['ben@code2create.com'],`
-  `collections: {`
-    `Posts: {}`
-  `},`
-`};`
+`AdminConfig = {
+  name: 'My App',
+  adminEmails: ['ben@code2create.com'],
+  collections: {
+    Posts: {}
+  },
+};`
