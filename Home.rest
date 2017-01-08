@@ -27,13 +27,13 @@ Download to your packages directory and run `meteor add yogiben:admin` then go t
 The simplest possible config with one, 'Posts', collection. Create a new file as : `Admin_config.js ` and put it into a folder that work both sides ( server and client ) 
 
 _( usualy /lib/Admin_config.js )_
+::
 
-`AdminConfig = {
-  collections: {
-    Posts: {}
-  }
-};`
-***
+  AdminConfig = {
+    collections: {
+      Posts: {}
+    }
+   };
 
 
 **This config will make the first user admin.**
