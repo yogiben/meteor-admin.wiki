@@ -33,6 +33,8 @@ _( usualy /lib/Admin_config.js )_
     Posts: {}
   }
 };`
+***
+
 
 **This config will make the first user admin.**
 
