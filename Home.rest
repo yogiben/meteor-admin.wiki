@@ -1,3 +1,8 @@
+This wiki is an update as Meteor has been updated and have some breakpoints, also some packages have changed over time, but the Original Guide is not updated here a little help from a newbie to Meteor and Meteor-Admin. 
+I will try to update it as more details come out.
+This wiki is startd by a non Official staff of Meteor-Admin, by far you could find some errors or missing other code/links or whatever...
+ttbohemian
+
 0. Prerequisites
 ----------------
 
