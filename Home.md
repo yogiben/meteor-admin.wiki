@@ -1,3 +1,5 @@
+
+***
 Getting started
 
 ## 0. Prerequisites
@@ -26,11 +28,11 @@ The simplest possible config with one, 'Posts', collection. Create a new file as
 
 _( usualy /lib/Admin_config.js )_
 
-`AdminConfig = {`
-  `collections: {`
-    `Posts: {}`
-  `}`
-`};`
+`AdminConfig = {
+  collections: {
+    Posts: {}
+  }
+};`
 
 **This config will make the first user admin.**
 
