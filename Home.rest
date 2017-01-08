@@ -46,3 +46,11 @@ You can also set the adminEmails property which will will override this.
       Posts: {}
     },
   };
+
+3. Define your data models
+--------------------------
+
+If you are unfamiliar with autoform or collection2 or collection-helpers you should check them out now.
+
+You need to define and attach a schema to the collections that you want to edit via the admin dashboard.
+Check out the documentation.
