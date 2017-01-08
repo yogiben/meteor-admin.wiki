@@ -57,7 +57,7 @@ You can also set the adminEmails property which will will override this.
     },
   };
 
-3. Define your data models
+3. Define your data models ( uncompleted )
 --------------------------
 
 If you are unfamiliar with autoform or collection2 or collection-helpers you should check them out now.
