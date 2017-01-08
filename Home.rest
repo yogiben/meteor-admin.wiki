@@ -55,3 +55,30 @@ If you are unfamiliar with autoform or collection2 or collection-helpers you sho
 
 You need to define and attach a schema to the collections that you want to edit via the admin dashboard.
 Check out the documentation.
+
+
+
+AdminLTE Skin
+-------------
+In order to customise the skin, add the key skin with one of the allowed values. skin defaults to "blue".
+
+Available skins: 
+*black 
+*black-light 
+*blue 
+*blue-light 
+*green 
+*green-light 
+*purple 
+*purple-light 
+*red 
+*red-light 
+*yellow 
+*yellow-light
+::
+
+  AdminConfig = {
+    // ...
+    skin: 'black-light',
+    // ...
+  }
